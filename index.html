@@ -1,0 +1,2092 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfect Boys Detailing — Doorstep Auto Detailing</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080a0d'/%3E%3Cpath d='M16 5L26 11v10L16 27 6 21V11z' fill='none' stroke='%23ee2026' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23ee2026'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="preload" href="fonts/pricedown.otf" as="font" type="font/otf" crossorigin />
+  <link rel="stylesheet" href="vendor/lenis.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="is-loading">
+  <!-- Full-Viewport Brand Preloader (Spylt-inspired dual-tone draw-on + counter) -->
+  <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading Perfect Boys Detailing">
+    <div class="preloader-glow" aria-hidden="true"></div>
+
+    <div class="preloader-center">
+      <!-- Dual-tone SVG stroke-draw + fill wordmark in Pricedown -->
+      <svg class="preloader-wordmark" viewBox="0 0 840 144" fill="none" xmlns="http://www.w3.org/2000/svg"
+        aria-label="Perfect Boys">
+        <text id="wordmarkTrail" x="420" y="108" text-anchor="middle" class="preloader-text preloader-text-trail">
+          Perfect Boys
+        </text>
+        <text id="wordmarkStroke" x="420" y="108" text-anchor="middle" class="preloader-text preloader-text-stroke">
+          Perfect Boys
+        </text>
+        <text id="wordmarkFill" x="420" y="108" text-anchor="middle" class="preloader-text preloader-text-fill">
+          Perfect Boys
+        </text>
+      </svg>
+
+      <div class="preloader-sub" id="preloaderSub">DOORSTEP AUTO DETAILING</div>
+    </div>
+
+    <div class="preloader-progress">
+      <div class="preloader-percent" id="preloaderPercent">0 %</div>
+      <div class="preloader-track" aria-hidden="true">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden SVG clip-path definitions for exact concave notched card silhouettes -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Bottom-left news card: 304 x 204 viewBox -->
+      <clipPath id="clip-news-card" clipPathUnits="objectBoundingBox">
+        <path d="M 0.0855,0
+             L 0.5625,0
+             C 0.618,0 0.6316,0.039 0.6316,0.118
+             L 0.6316,0.165
+             C 0.6316,0.275 0.674,0.343 0.75,0.343
+             L 0.908,0.343
+             C 0.967,0.343 1,0.392 1,0.475
+             L 1,0.8725
+             C 1,0.943 0.961,1 0.9145,1
+             L 0.0855,1
+             C 0.039,1 0,0.943 0,0.8725
+             L 0,0.1275
+             C 0,0.057 0.039,0 0.0855,0 Z" />
+      </clipPath>
+
+      <!-- Mini floating hotspot card: 152 x 136 viewBox -->
+      <clipPath id="clip-mini-card" clipPathUnits="objectBoundingBox">
+        <path d="M 0.105,0
+             L 0.715,0
+             C 0.768,0 0.785,0.04 0.785,0.105
+             L 0.785,0.145
+             C 0.785,0.228 0.832,0.268 0.902,0.268
+             L 0.928,0.268
+             C 0.974,0.268 1,0.312 1,0.382
+             L 1,0.882
+             C 1,0.947 0.953,1 0.895,1
+             L 0.105,1
+             C 0.047,1 0,0.947 0,0.882
+             L 0,0.118
+             C 0,0.053 0.047,0 0.105,0 Z" />
+      </clipPath>
+
+      <!-- Right deck top stepped peeking card (back white & middle texture) -->
+      <clipPath id="clip-deck-tab" clipPathUnits="objectBoundingBox">
+        <path d="M 0.078,0
+             L 0.728,0
+             C 0.782,0 0.808,0.055 0.818,0.16
+             C 0.828,0.275 0.858,0.32 0.916,0.32
+             C 0.968,0.32 1,0.39 1,0.52
+             L 1,1
+             L 0,1
+             L 0,0.18
+             C 0,0.075 0.032,0 0.078,0 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <main class="hero-stage" id="home">
+    <!-- Full-bleed dark studio automotive backdrop -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="studio-concrete-wall"></div>
+      <div class="studio-floor"></div>
+      <div class="headlight-beam"></div>
+      <img src="assets/hero-car.jpg"
+        alt="Sleek freshly detailed luxury car side profile in a dark concrete studio with bright headlight beam"
+        class="hero-bg-img" />
+      <div class="hero-vignette"></div>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <div class="nav-left">
+        <a href="#home" class="brand" aria-label="Perfect Boys Detailing Home">
+          <!-- Original minimalist red geometric crest for Perfect Boys Detailing -->
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 3L27.5 9.6V22.4L16 29L4.5 22.4V9.6L16 3Z" stroke="#EE2026" stroke-width="2.2"
+              stroke-linejoin="round" />
+            <path d="M16 8.5L21 16L16 23.5L11 16L16 8.5Z" fill="#EE2026" />
+          </svg>
+          <span class="brand-wordmark">PERFECT BOYS</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#why-us" class="nav-link">Our Process</a>
+          <button type="button" class="nav-link" data-modal="book">Book Now</button>
+        </nav>
+      </div>
+
+      <div class="nav-right">
+        <div class="search-shell" id="searchShell">
+          <input type="text" id="searchInput" class="search-input" placeholder="Ask for information..."
+            aria-label="Ask for detailing information" autocomplete="off" />
+          <button type="button" class="search-btn" id="searchBtn" aria-label="Search detailing info">
+            <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M5 13L13 5M13 5H6.5M13 5V11.5" stroke="#EE2026" stroke-width="1.9" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="search-dropdown" id="searchDropdown" role="listbox" aria-label="Quick answers"></div>
+        </div>
+
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Headline Block -->
+    <section class="hero-copy" aria-label="Introduction">
+      <div class="eyebrow">THE SHINE IS NOW</div>
+      <h1 class="hero-title">
+        <span class="title-line">Discover how we are</span>
+        <span class="title-line title-line-accent">
+          <span class="title-pill">changing</span>
+          <button type="button" class="hero-arrow-circle" data-modal="services"
+            aria-label="Explore our doorstep detailing services">
+            <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <path d="M8.5 8.5L19.5 19.5M19.5 19.5V10.5M19.5 19.5H10.5" stroke="#FFFFFF" stroke-width="2.1"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </span>
+        <span class="title-line">the world of auto detailing</span>
+      </h1>
+    </section>
+
+    <!-- Bottom-Left Frosted Glass Quick Action Tabs -->
+    <div class="hero-action-tabs" aria-label="Quick contact and booking actions">
+      <button type="button" class="glass-action-tab glass-action-primary" data-modal="book"
+        aria-label="Book doorstep detailing now">
+        <span>Book Now</span>
+        <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <a href="https://wa.me/919944178327" target="_blank" rel="noopener noreferrer"
+        class="glass-action-tab glass-action-wa" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M20.5 11.9c0 4.7-3.8 8.5-8.5 8.5-1.5 0-2.9-.4-4.1-1.1L3.5 20.5l1.2-4.2A8.46 8.46 0 0 1 3.5 12C3.5 7.2 7.3 3.4 12 3.4s8.5 3.8 8.5 8.5Z"
+            stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+          <path
+            d="M9.4 8.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.8-.9 2s.9 2.4 1 2.5c.1.2 1.7 2.7 4.2 3.7 2.1.8 2.5.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.8c-.1.1-.2.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4 0-.1 0-.3-.1-.4l-.7-1.6Z"
+            fill="currentColor" />
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+
+      <a href="tel:+919944178327" class="glass-action-tab glass-action-call" aria-label="Call Perfect Boys Detailing">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M6.5 4h3l1.5 4.2-2 1.8a12 12 0 0 0 5 5l1.8-2L20 14.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4Z"
+            stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        </svg>
+        <span>Call Us</span>
+      </a>
+    </div>
+
+    <!-- Right-Side Stacked Vertical Feature Card Deck -->
+    <aside class="deck-wrap" aria-label="Featured Detailing Highlights">
+      <!-- Back-most white peeking tab card -->
+      <div class="deck-peek deck-peek-white" id="deckPeekWhite" aria-hidden="true"></div>
+
+      <!-- Middle crimson abstract texture peeking tab card -->
+      <div class="deck-peek deck-peek-texture" id="deckPeekTexture" aria-hidden="true">
+        <img src="assets/red-abstract-texture.jpg" alt="" />
+      </div>
+
+      <!-- Front main active card -->
+      <div class="deck-card" id="deckCard">
+        <div class="deck-photo-frame">
+          <img src="assets/wheel-a.jpg" alt="Mirror-gloss forged wheel and freshly detailed metallic finish"
+            id="deckCardImg" />
+        </div>
+
+        <button type="button" class="deck-red-bar" id="deckNextBtn" aria-label="Next detailing highlight">
+          <span id="deckBarTitle">Graphene Coating</span>
+          <span class="deck-bar-icon">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 4.5L11.5 11.5M11.5 11.5V5.8M11.5 11.5H5.8" stroke="#110909" stroke-width="1.4"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </button>
+
+        <div class="deck-content">
+          <div class="deck-dots" role="tablist" aria-label="Feature slides">
+            <button type="button" class="deck-dot active" data-slide="0" role="tab" aria-selected="true"
+              aria-label="Slide 1: Graphene Coating"></button>
+            <button type="button" class="deck-dot" data-slide="1" role="tab" aria-selected="false"
+              aria-label="Slide 2: Water Wash & Wax"></button>
+            <button type="button" class="deck-dot" data-slide="2" role="tab" aria-selected="false"
+              aria-label="Slide 3: Interior Detailing"></button>
+            <button type="button" class="deck-dot" data-slide="3" role="tab" aria-selected="false"
+              aria-label="Slide 4: 50+ Services"></button>
+          </div>
+
+          <h2 class="deck-heading" id="deckHeading">
+            ₹13,999 &middot; 5 Years<br />Warranty Shield
+          </h2>
+          <p class="deck-desc" id="deckDesc">
+            Carbon-matrix gloss built for heat, dust &amp; water spots&mdash;paired with Ceramic (₹11,999) &amp;
+            Borophene (₹14,999).
+          </p>
+
+          <!-- Crisp generated barcode -->
+          <button type="button" class="barcode-btn" data-modal="book" aria-label="Scan barcode or click to book">
+            <svg class="barcode-svg" id="barcodeSvg" viewBox="0 0 236 38" preserveAspectRatio="none"
+              aria-hidden="true"></svg>
+          </button>
+
+          <button type="button" class="deck-scan-link" data-modal="book">
+            Scan to Know More
+          </button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- =========================================
+       KPI STATS GLASS TICKER STRIP
+       ========================================= -->
+  <section class="stats-marquee" aria-label="Key Service Metrics">
+    <div class="stats-track">
+      <div class="stats-group">
+        <div class="stat-pill"><strong>50+</strong><span class="micro-pill">Detailing Services</span></div>
+        <span class="stat-dot" aria-hidden="true"></span>
+        <div class="stat-pill"><strong>90%</strong><span class="micro-pill">Water Saved</span></div>
+        <span class="stat-dot" aria-hidden="true"></span>
+        <div class="stat-pill"><strong>98%</strong><span class="micro-pill">Satisfaction</span></div>
+        <span class="stat-dot" aria-hidden="true"></span>
+        <div class="stat-pill"><strong>7 Yr</strong><span class="micro-pill">Max Coating Warranty</span></div>
+        <span class="stat-dot" aria-hidden="true"></span>
+      </div>
+      <div class="stats-group" aria-hidden="true">
+        <div class="stat-pill"><strong>50+</strong><span class="micro-pill">Detailing Services</span></div>
+        <span class="stat-dot"></span>
+        <div class="stat-pill"><strong>90%</strong><span class="micro-pill">Water Saved</span></div>
+        <span class="stat-dot"></span>
+        <div class="stat-pill"><strong>98%</strong><span class="micro-pill">Satisfaction</span></div>
+        <span class="stat-dot"></span>
+        <div class="stat-pill"><strong>7 Yr</strong><span class="micro-pill">Max Coating Warranty</span></div>
+        <span class="stat-dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       ABOUT SECTION — STACKED DECK + GLASS TILES
+       ========================================= -->
+  <section class="site-section studio-bg about-section" id="about">
+    <div class="section-shell">
+      <div class="about-grid">
+        <!-- Left: Signature 3-layer stacked deck card echoing hero right card -->
+        <div class="about-deck-wrap reveal">
+          <div class="deck-peek deck-peek-white about-peek-white" aria-hidden="true"></div>
+          <div class="deck-peek deck-peek-texture about-peek-texture" aria-hidden="true">
+            <img src="assets/red-abstract-texture.jpg" alt="" />
+          </div>
+          <div class="about-deck-card">
+            <div class="about-photo-frame">
+              <img src="assets/wheel-a.jpg"
+                alt="Freshly detailed forged alloy wheel under studio inspection lighting" />
+              <span class="photo-status-pill">
+                <span class="badge-dot"></span>
+                <span>Eco-Friendly Waterless Care</span>
+              </span>
+            </div>
+            <div class="deck-red-bar about-red-bar">
+              <span>Studio-Grade Doorstep</span>
+              <span class="deck-bar-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M4.5 4.5L11.5 11.5M11.5 11.5V5.8M11.5 11.5H5.8" stroke="#110909" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <div class="about-deck-foot">
+              <div class="about-stat-pair">
+                <div><strong>5+ Years</strong><span>Detailing Excellence</span></div>
+                <div class="pair-sep" aria-hidden="true"></div>
+                <div><strong>100%</strong><span>Doorstep Equipped</span></div>
+              </div>
+              <svg class="mini-barcode" data-barcode aria-hidden="true"></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Hero-style pill headline + 3 concave-notched glass pillar tiles -->
+        <div class="about-content reveal">
+          <div class="section-eyebrow">ABOUT PERFECT BOYS</div>
+          <h2 class="section-title hero-echo-title">
+            <span class="title-line">Studio-Grade Finish,</span>
+            <span class="title-line title-line-accent">
+              <span class="section-title-pill">Zero</span>
+              <span class="section-arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M8.5 8.5L19.5 19.5M19.5 19.5V10.5M19.5 19.5H10.5" stroke="#FFFFFF" stroke-width="2.1"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>waiting rooms.</span>
+            </span>
+          </h2>
+          <p class="section-lead">
+            <strong>Perfect Boys Detailing</strong> delivers eco-friendly doorstep car washing and
+            long-lasting surface protection built for harsh daily roads and weather. We combine
+            racing-speed workflow with obsessive detailing chemistry&mdash;no drop-offs, no swirl
+            marks, and up to 90% less water wasted.
+          </p>
+
+          <div class="pillar-stack">
+            <article class="glass-notch-sm pillar-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <span class="tile-notch-circle" aria-hidden="true">
+                <svg viewBox="0 0 14 14" fill="none">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3l7 4v5c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V7l7-4Z" stroke="currentColor" stroke-width="1.5"
+                    stroke-linejoin="round" />
+                  <circle cx="12" cy="11.5" r="2.2" fill="#EE2026" />
+                </svg>
+              </div>
+              <div class="tile-copy">
+                <span class="micro-pill">01 &middot; Mission</span>
+                <h3>Eco-Safe Showroom Results</h3>
+                <p>Waterless detailing solutions built to deliver mirror-gloss finish right in your driveway.</p>
+              </div>
+            </article>
+
+            <article class="glass-notch-sm pillar-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <span class="tile-notch-circle" aria-hidden="true">
+                <svg viewBox="0 0 14 14" fill="none">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M12 7v5l3.5 2" stroke="#EE2026" stroke-width="1.7" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="tile-copy">
+                <span class="micro-pill">02 &middot; Vision</span>
+                <h3>Most Trusted Doorstep Crew</h3>
+                <p>Bringing transparent pricing, trained specialists, and real gloss to every neighborhood.</p>
+              </div>
+            </article>
+
+            <article class="glass-notch-sm pillar-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <span class="tile-notch-circle" aria-hidden="true">
+                <svg viewBox="0 0 14 14" fill="none">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3l2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4L12 3Z" stroke="currentColor"
+                    stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="tile-copy">
+                <span class="micro-pill">03 &middot; Experience</span>
+                <h3>5+ Years of Obsessive Shine</h3>
+                <p>Doorstep washes, machine buffing &amp; Ceramic, Graphene &amp; Borophene care.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       SERVICES & PRICING — NOTCHED GLASS TILES
+       ========================================= -->
+  <section class="site-section studio-bg-alt services-section" id="services">
+    <div class="section-shell">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-eyebrow">OUR SERVICES</div>
+          <h2 class="section-title hero-echo-title">
+            <span class="title-line">Transparent Packages</span>
+            <span class="title-line title-line-accent">
+              <span>for</span>
+              <span class="section-title-pill">every</span>
+              <span class="section-arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M8.5 8.5L19.5 19.5M19.5 19.5V10.5M19.5 19.5H10.5" stroke="#FFFFFF" stroke-width="2.1"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>drive.</span>
+            </span>
+          </h2>
+        </div>
+
+        <!-- 50+ Services Glass Callout Pill -->
+        <button type="button" class="services-count-pill" data-modal="book">
+          <span class="count-num">50+</span>
+          <span class="count-label">Doorstep Services</span>
+          <span class="count-orb" aria-hidden="true">&nearr;</span>
+        </button>
+      </div>
+
+      <!-- Category Tab Bar -->
+      <div class="cat-bar reveal">
+        <div class="cat-tabs" role="tablist" aria-label="Service category">
+          <button type="button" class="cat-tab active" data-cat="wash" role="tab" aria-selected="true">
+            Wash, Interior &amp; Add-Ons
+          </button>
+          <button type="button" class="cat-tab" data-cat="coating" role="tab" aria-selected="false">
+            Coatings &amp; Warranties
+          </button>
+        </div>
+        <span class="cat-hint">
+          <span class="halo-dot" aria-hidden="true"></span>
+          Doorstep service &middot; Transparent rates up to 50+ services
+        </span>
+      </div>
+
+      <!-- PANEL 1: WASH, INTERIOR & TARGETED UPGRADES -->
+      <div class="cat-panel active" id="panelWash">
+        <div class="pricing-grid">
+          <!-- Water Wash -->
+          <article class="glass-notch-lg price-card reveal">
+            <div class="notch-bay-cut" aria-hidden="true"></div>
+            <button type="button" class="notch-bay-btn" data-book-service="Water Wash" data-book-cat="wash"
+              aria-label="Book Water Wash">
+              <span>Book</span>
+              <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="#FFFFFF" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="price-card-top">
+              <span class="micro-pill">Essential</span>
+              <div class="price-badge-row">
+                <span class="price-orb" aria-hidden="true">01</span>
+                <div>
+                  <h3>Water Wash</h3>
+                  <p class="price-sub">Crisp doorstep wash &amp; exterior shine</p>
+                </div>
+              </div>
+              <div class="price-amount">
+                <span class="price-value">₹499</span>
+                <span class="price-tier-note">per visit</span>
+              </div>
+            </div>
+            <ul class="price-features">
+              <li>Safe doorstep exterior water wash</li>
+              <li>Wheels, tires &amp; arch rinse</li>
+              <li>Streak-free glass &amp; mirror wipe</li>
+              <li>Plush microfiber scratch-free dry</li>
+              <li>Fast refresh right at your driveway</li>
+            </ul>
+            <button type="button" class="card-cta" data-book-service="Water Wash" data-book-cat="wash">
+              <span>Book Water Wash</span>
+              <span class="cta-orb" aria-hidden="true">&nearr;</span>
+            </button>
+          </article>
+
+          <!-- Interior Detailing (Featured stacked-deck shell) -->
+          <div class="featured-deck-shell reveal">
+            <div class="featured-tab-white" aria-hidden="true"></div>
+            <div class="featured-tab-red" aria-hidden="true">
+              <img src="assets/red-abstract-texture.jpg" alt="" />
+            </div>
+            <article class="glass-notch-lg price-card price-card-featured">
+              <div class="notch-bay-cut notch-bay-cut-dark" aria-hidden="true"></div>
+              <button type="button" class="notch-bay-btn" data-book-service="Interior Detailing" data-book-cat="wash"
+                aria-label="Book Interior Detailing">
+                <span>Book</span>
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="#FFFFFF" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <div class="price-card-top">
+                <span class="micro-pill micro-pill-red">Most Popular</span>
+                <div class="price-badge-row">
+                  <span class="price-orb price-orb-red" aria-hidden="true">02</span>
+                  <div>
+                    <h3>Interior Detailing</h3>
+                    <p class="price-sub">Deep cabin cleaning &amp; matte conditioning</p>
+                  </div>
+                </div>
+                <div class="price-amount">
+                  <span class="price-value">₹1,999</span>
+                  <span class="price-tier-note">complete cabin</span>
+                </div>
+              </div>
+              <ul class="price-features">
+                <li>Deep interior vacuuming &amp; crevice clean</li>
+                <li>Dashboard, console &amp; door pad dressing</li>
+                <li>Seats &amp; upholstery spot cleaning</li>
+                <li>AC vents, trims &amp; inner glass shine</li>
+                <li>Fresh, dust-free cabin deodorizing</li>
+              </ul>
+              <svg class="mini-barcode mini-barcode-card" data-barcode aria-hidden="true"></svg>
+              <button type="button" class="card-cta card-cta-red" data-book-service="Interior Detailing"
+                data-book-cat="wash">
+                <span>Book Interior Detailing</span>
+                <span class="cta-orb cta-orb-dark" aria-hidden="true">&searr;</span>
+              </button>
+            </article>
+          </div>
+
+          <!-- Premium Interior Detailing -->
+          <article class="glass-notch-lg price-card reveal">
+            <div class="notch-bay-cut" aria-hidden="true"></div>
+            <button type="button" class="notch-bay-btn" data-book-service="Premium Interior Detailing"
+              data-book-cat="wash" aria-label="Book Premium Interior Detailing">
+              <span>Book</span>
+              <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="#FFFFFF" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="price-card-top">
+              <span class="micro-pill">Deep Restore</span>
+              <div class="price-badge-row">
+                <span class="price-orb" aria-hidden="true">03</span>
+                <div>
+                  <h3>Premium Interior Detailing</h3>
+                  <p class="price-sub">Full extraction, steam &amp; leather restoration</p>
+                </div>
+              </div>
+              <div class="price-amount">
+                <span class="price-value">₹3,499</span>
+                <span class="price-tier-note">full restoration</span>
+              </div>
+            </div>
+            <ul class="price-features">
+              <li>Everything in Interior Detailing</li>
+              <li>Deep roof liner, carpet &amp; floor extraction</li>
+              <li>Intensive seat &amp; leather conditioning</li>
+              <li>Stubborn stain &amp; odor neutralization</li>
+              <li>Factory-matte UV interior trim shield</li>
+            </ul>
+            <button type="button" class="card-cta" data-book-service="Premium Interior Detailing" data-book-cat="wash">
+              <span>Book Premium Interior</span>
+              <span class="cta-orb" aria-hidden="true">&nearr;</span>
+            </button>
+          </article>
+        </div>
+
+        <!-- Add-Ons & Upgrades (Hero Mini Wheel Card style) -->
+        <div class="addons-wrap reveal">
+          <div class="addons-head">
+            <div class="addons-title-group">
+              <span class="micro-pill">Add-Ons &amp; Upgrades</span>
+              <h3>Gloss, Clarity &amp; Interior Care</h3>
+            </div>
+            <span>Pair with any wash or book standalone</span>
+          </div>
+          <div class="addons-grid addons-grid-4">
+            <div class="glass-notch-sm addon-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <button type="button" class="tile-notch-circle" data-book-service="Wax Polish" data-book-cat="wash"
+                aria-label="Add Wax Polish">
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="addon-icon-stage" aria-hidden="true">
+                <svg viewBox="0 0 48 32" fill="none">
+                  <path d="M24 5l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" stroke="#FFFFFF" stroke-width="1.6"
+                    stroke-linejoin="round" />
+                  <circle cx="35" cy="9" r="2" fill="#EE2026" />
+                </svg>
+              </div>
+              <div class="addon-meta">
+                <div>
+                  <h4>Wax Polish</h4>
+                  <p>Rich carnauba shine &amp; smooth protective slickness.</p>
+                </div>
+                <strong>₹299</strong>
+              </div>
+            </div>
+
+            <div class="glass-notch-sm addon-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <button type="button" class="tile-notch-circle" data-book-service="Headlight Polish" data-book-cat="wash"
+                aria-label="Add Headlight Polish">
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="addon-icon-stage" aria-hidden="true">
+                <svg viewBox="0 0 48 32" fill="none">
+                  <path d="M22 8C14 8 8 11.5 8 16s6 8 14 8V8Z" stroke="#FFFFFF" stroke-width="1.6"
+                    stroke-linejoin="round" />
+                  <path d="M27 11l13-3M27 16h14M27 21l13 3" stroke="#EE2026" stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="addon-meta">
+                <div>
+                  <h4>Headlight Polish</h4>
+                  <p>Clears oxidation &amp; yellowing for crisp night beams.</p>
+                </div>
+                <strong>₹699</strong>
+              </div>
+            </div>
+
+            <div class="glass-notch-sm addon-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <button type="button" class="tile-notch-circle" data-book-service="Windshield Polish + Rain Repellent"
+                data-book-cat="wash" aria-label="Add Windshield Polish and Rain Repellent">
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="addon-icon-stage" aria-hidden="true">
+                <svg viewBox="0 0 48 32" fill="none">
+                  <path d="M6 25L12 8h24l6 17H6Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"
+                    opacity="0.85" />
+                  <path d="M24 25L16 11" stroke="#EE2026" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="31" cy="14" r="1.4" fill="#FFFFFF" />
+                  <circle cx="34" cy="19" r="1.4" fill="#FFFFFF" />
+                </svg>
+              </div>
+              <div class="addon-meta">
+                <div>
+                  <h4>Windshield Polish + Rain Repellent</h4>
+                  <p>Water-beading clarity with <strong>2 months warranty</strong>.</p>
+                </div>
+                <strong>₹1,499</strong>
+              </div>
+            </div>
+
+            <div class="glass-notch-sm addon-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <button type="button" class="tile-notch-circle" data-book-service="Floor Mats" data-book-cat="wash"
+                aria-label="Order Floor Mats">
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="addon-icon-stage" aria-hidden="true">
+                <svg viewBox="0 0 48 32" fill="none">
+                  <rect x="9" y="8" width="30" height="16" rx="4" stroke="#FFFFFF" stroke-width="1.6" />
+                  <path d="M15 13h18M15 19h18" stroke="#EE2026" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="addon-meta">
+                <div>
+                  <h4>Floor Mats</h4>
+                  <p>Custom-fit protective mats for clean, rugged cabins.</p>
+                </div>
+                <strong><small>From </small>₹3,999</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANEL 2: COATINGS & WARRANTIES -->
+      <div class="cat-panel" id="panelCoating">
+        <div class="pricing-grid">
+          <!-- Ceramic Coating -->
+          <article class="glass-notch-lg price-card">
+            <div class="notch-bay-cut" aria-hidden="true"></div>
+            <button type="button" class="notch-bay-btn" data-book-service="Ceramic Coating" data-book-cat="coating"
+              aria-label="Book Ceramic Coating">
+              <span>Book</span>
+              <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="#FFFFFF" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="price-card-top">
+              <span class="micro-pill">2&ndash;3 Yr Warranty</span>
+              <div class="price-badge-row">
+                <span class="price-orb" aria-hidden="true">C</span>
+                <div>
+                  <h3>Ceramic Coating</h3>
+                  <p class="price-sub">High-gloss SiO<sub>2</sub> hydrophobic protection</p>
+                </div>
+              </div>
+              <div class="price-amount">
+                <span class="price-value">₹11,999</span>
+                <span class="price-tier-note">starting from</span>
+              </div>
+            </div>
+            <ul class="price-features">
+              <li>Silicon dioxide (SiO<sub>2</sub>) bonded paint layer</li>
+              <li><strong>2&ndash;3 years warranty</strong> protection</li>
+              <li>High gloss depth &amp; easier routine washes</li>
+              <li>Strong resistance to UV fade &amp; stains</li>
+              <li>Doorstep application under controlled prep</li>
+            </ul>
+            <button type="button" class="card-cta" data-book-service="Ceramic Coating" data-book-cat="coating">
+              <span>Book Ceramic Coating</span>
+              <span class="cta-orb" aria-hidden="true">&nearr;</span>
+            </button>
+          </article>
+
+          <!-- Graphene Coating (Featured stacked-deck shell) -->
+          <div class="featured-deck-shell">
+            <div class="featured-tab-white" aria-hidden="true"></div>
+            <div class="featured-tab-red" aria-hidden="true">
+              <img src="assets/red-abstract-texture.jpg" alt="" />
+            </div>
+            <article class="glass-notch-lg price-card price-card-featured">
+              <div class="notch-bay-cut notch-bay-cut-dark" aria-hidden="true"></div>
+              <button type="button" class="notch-bay-btn" data-book-service="Graphene Coating" data-book-cat="coating"
+                aria-label="Book Graphene Coating">
+                <span>Book</span>
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="#FFFFFF" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <div class="price-card-top">
+                <span class="micro-pill micro-pill-red">5 Years Warranty</span>
+                <div class="price-badge-row">
+                  <span class="price-orb price-orb-red" aria-hidden="true">G</span>
+                  <div>
+                    <h3>Graphene Coating</h3>
+                    <p class="price-sub">Carbon matrix engineered for heat &amp; dust</p>
+                  </div>
+                </div>
+                <div class="price-amount">
+                  <span class="price-value">₹13,999</span>
+                  <span class="price-tier-note">5 yrs protection</span>
+                </div>
+              </div>
+              <ul class="price-features">
+                <li>Deeper, richer mirror gloss than ceramic</li>
+                <li><strong>5 years warranty</strong> carbon protection</li>
+                <li>Superior heat dissipation &mdash; fewer water spots</li>
+                <li>Extreme hydrophobic dust &amp; dirt repellency</li>
+                <li>UV, oxidation &amp; chemical stain shield</li>
+              </ul>
+              <svg class="mini-barcode mini-barcode-card" data-barcode aria-hidden="true"></svg>
+              <button type="button" class="card-cta card-cta-red" data-book-service="Graphene Coating"
+                data-book-cat="coating">
+                <span>Book Graphene Coating</span>
+                <span class="cta-orb cta-orb-dark" aria-hidden="true">&searr;</span>
+              </button>
+            </article>
+          </div>
+
+          <!-- Borophene Coating -->
+          <article class="glass-notch-lg price-card">
+            <div class="notch-bay-cut" aria-hidden="true"></div>
+            <button type="button" class="notch-bay-btn" data-book-service="Borophene Coating" data-book-cat="coating"
+              aria-label="Book Borophene Coating">
+              <span>Book</span>
+              <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="#FFFFFF" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="price-card-top">
+              <span class="micro-pill">7 Years Warranty</span>
+              <div class="price-badge-row">
+                <span class="price-orb" aria-hidden="true">B</span>
+                <div>
+                  <h3>Borophene Coating</h3>
+                  <p class="price-sub">Maximum-slickness next-gen paint armor</p>
+                </div>
+              </div>
+              <div class="price-amount">
+                <span class="price-value">₹14,999</span>
+                <span class="price-tier-note">7 yrs protection</span>
+              </div>
+            </div>
+            <ul class="price-features">
+              <li>Next-generation borophene-based matrix</li>
+              <li><strong>7 years warranty</strong> ultimate shield</li>
+              <li>Enhanced slickness &amp; self-cleaning beading</li>
+              <li>Deep wet-look finish on dark &amp; metallic paint</li>
+              <li>Precision pre-coating inspection &amp; prep</li>
+            </ul>
+            <button type="button" class="card-cta" data-book-service="Borophene Coating" data-book-cat="coating">
+              <span>Book Borophene Coating</span>
+              <span class="cta-orb" aria-hidden="true">&nearr;</span>
+            </button>
+          </article>
+        </div>
+
+        <!-- Entry & Mid Coatings Row -->
+        <div class="addons-wrap">
+          <div class="addons-head">
+            <div class="addons-title-group">
+              <span class="micro-pill">More Coatings</span>
+              <h3>Teflon &amp; Nano Crystal Protection</h3>
+            </div>
+            <span>Doorstep prep &amp; glossy finish included</span>
+          </div>
+          <div class="addons-grid addons-grid-2">
+            <div class="glass-notch-sm addon-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <button type="button" class="tile-notch-circle" data-book-service="Teflon Coating" data-book-cat="coating"
+                aria-label="Book Teflon Coating">
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="addon-meta">
+                <div>
+                  <span class="micro-pill">Gloss Sealant</span>
+                  <h4>Teflon Coating</h4>
+                  <p>Affordable swirl-softening polish &amp; paint gloss protection.</p>
+                </div>
+                <strong><small>From </small>₹2,999</strong>
+              </div>
+            </div>
+
+            <div class="glass-notch-sm addon-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <button type="button" class="tile-notch-circle" data-book-service="Nano Crystal Coating"
+                data-book-cat="coating" aria-label="Book Nano Crystal Coating">
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="addon-meta">
+                <div>
+                  <span class="micro-pill micro-pill-red">1 Year Warranty</span>
+                  <h4>Nano Crystal Coating</h4>
+                  <p>Crystalline hydrophobic shine with <strong>1 year warranty</strong>.</p>
+                </div>
+                <strong>₹8,999</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Complete Warranty Coatings Comparison Table -->
+        <div class="glass-tile compare-card">
+          <div class="compare-head">
+            <div>
+              <span class="micro-pill micro-pill-red">Compare Warranties</span>
+              <h3>Which Coating Fits Your Car?</h3>
+              <p>Side-by-side price &amp; warranty breakdown across our doorstep coating lineup.</p>
+            </div>
+            <span class="micro-pill">4 Warranty Tiers</span>
+          </div>
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Coating</th>
+                  <th>Price</th>
+                  <th>Warranty</th>
+                  <th>Best For</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Nano Crystal Coating</td>
+                  <td>₹8,999</td>
+                  <td>1 Year</td>
+                  <td>Crisp crystal shine &amp; entry hydrophobic coat</td>
+                </tr>
+                <tr>
+                  <td>Ceramic Coating</td>
+                  <td>Starting from ₹11,999</td>
+                  <td>2&ndash;3 Years</td>
+                  <td>Everyday gloss &amp; SiO<sub>2</sub> UV resistance</td>
+                </tr>
+                <tr class="row-highlight">
+                  <td><strong>Graphene Coating</strong></td>
+                  <td><strong>₹13,999</strong></td>
+                  <td><strong>5 Years</strong></td>
+                  <td><strong>Best value &mdash; heat, dust &amp; water-spot shield</strong></td>
+                </tr>
+                <tr class="row-highlight">
+                  <td><strong>Borophene Coating</strong></td>
+                  <td><strong>₹14,999</strong></td>
+                  <td><strong>7 Years</strong></td>
+                  <td><strong>Best value &mdash; maximum durability &amp; ultra-slick finish</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Up to 50+ Services Banner -->
+      <div class="glass-tile more-services-bar reveal">
+        <div class="more-services-copy">
+          <span class="section-title-pill count-pill-inline">50+</span>
+          <div>
+            <h3>Up to 50+ doorstep detailing services available</h3>
+            <p>Looking for a custom combo, engine bay care, odor removal, or fleet care? Ask for the complete service
+              menu.</p>
+          </div>
+        </div>
+        <button type="button" class="card-cta card-cta-red more-services-btn" data-modal="book">
+          <span>Request Full Menu</span>
+          <span class="cta-orb cta-orb-dark" aria-hidden="true">&nearr;</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       WHY CHOOSE US — NOTCHED GLASS TILES
+       ========================================= -->
+  <section class="site-section studio-bg why-section" id="why-us">
+    <div class="section-shell">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-eyebrow">WHY CHOOSE PERFECT BOYS</div>
+          <h2 class="section-title hero-echo-title">
+            <span class="title-line">Built for Real Shine,</span>
+            <span class="title-line title-line-accent">
+              <span class="section-title-pill">Zero</span>
+              <span class="section-arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M8.5 8.5L19.5 19.5M19.5 19.5V10.5M19.5 19.5H10.5" stroke="#FFFFFF" stroke-width="2.1"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>shortcuts.</span>
+            </span>
+          </h2>
+        </div>
+        <p class="section-head-copy">
+          Premium professional-grade products, trained technicians, and transparent doorstep
+          workflows designed to protect paintwork for the long run.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <article class="glass-notch-sm why-card reveal">
+          <div class="tile-corner-cut" aria-hidden="true"></div>
+          <span class="tile-notch-circle" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none">
+              <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <div class="tile-icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="8.5" r="3.2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M5.5 19.5c.8-3.4 3.4-5.2 6.5-5.2s5.7 1.8 6.5 5.2" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3>Professional Team</h3>
+          <p>Trained, dedicated detailing specialists who treat every vehicle with studio precision.</p>
+        </article>
+
+        <article class="glass-notch-sm why-card reveal">
+          <div class="tile-corner-cut" aria-hidden="true"></div>
+          <span class="tile-notch-circle" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none">
+              <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <div class="tile-icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3l2.2 5.2L19.5 10l-5.3 2.2L12 17.5l-2.2-5.3L4.5 10l5.3-1.8L12 3Z" stroke="currentColor"
+                stroke-width="1.5" stroke-linejoin="round" />
+              <circle cx="18" cy="18" r="1.4" fill="#EE2026" />
+            </svg>
+          </div>
+          <h3>Pro-Grade Tools &amp; Products</h3>
+          <p>3M compounds, eco-safe waterless solutions, and plush microfibers for swirl-free results.</p>
+        </article>
+
+        <article class="glass-notch-sm why-card reveal">
+          <div class="tile-corner-cut" aria-hidden="true"></div>
+          <span class="tile-notch-circle" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none">
+              <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <div class="tile-icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"
+                stroke-linejoin="round" />
+              <circle cx="12" cy="11" r="2" fill="#EE2026" />
+            </svg>
+          </div>
+          <h3>Doorstep Convenience</h3>
+          <p>We arrive right at your home or office parking spot&mdash;no drop-offs, no waiting queues.</p>
+        </article>
+
+        <article class="glass-notch-sm why-card reveal">
+          <div class="tile-corner-cut" aria-hidden="true"></div>
+          <span class="tile-notch-circle" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none">
+              <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <div class="tile-icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M13 3L5.5 13h5.5L10 21l8.5-10H13V3Z" stroke="currentColor" stroke-width="1.5"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Racing-Speed Workflow</h3>
+          <p>Tight, disciplined turnaround times without compromising quality or finish depth.</p>
+        </article>
+
+        <article class="glass-notch-lg why-card why-card-wide reveal">
+          <div class="notch-bay-cut" aria-hidden="true"></div>
+          <button type="button" class="notch-bay-btn" data-book-service="Water Wash" aria-label="View pricing and book">
+            <span>Book</span>
+            <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="#FFFFFF" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="tile-icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 12.5V6a2 2 0 0 1 2-2h6.5l7.5 7.5a1.5 1.5 0 0 1 0 2.1l-6.4 6.4a1.5 1.5 0 0 1-2.1 0L4 12.5Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+              <circle cx="8.5" cy="8.5" r="1.4" fill="#EE2026" />
+            </svg>
+          </div>
+          <div class="why-wide-copy">
+            <span class="micro-pill">Transparent Rates</span>
+            <h3>Honest, Affordable Pricing</h3>
+            <p>
+              Championship-level detailing and coating options tailored cleanly to your hatchback,
+              sedan, or SUV&mdash;transparent rates with zero hidden add-ons.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       OUR WORK GALLERY — RED-BAR DECK TILES
+       ========================================= -->
+  <section class="site-section studio-bg-alt gallery-section" id="gallery">
+    <div class="section-shell">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-eyebrow">OUR WORKS</div>
+          <h2 class="section-title hero-echo-title">
+            <span class="title-line">Real Builds From</span>
+            <span class="title-line title-line-accent">
+              <span class="section-title-pill">Tiruppur</span>
+              <span class="section-arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M8.5 8.5L19.5 19.5M19.5 19.5V10.5M19.5 19.5H10.5" stroke="#FFFFFF" stroke-width="2.1"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>driveways.</span>
+            </span>
+          </h2>
+        </div>
+        <p class="section-head-copy">
+          Actual doorstep washes, polishing &amp; coatings captured by our crew. Hover to pause, or
+          click any photo to inspect full size.
+        </p>
+      </div>
+    </div>
+
+    <!-- Seamless Infinite Right-to-Left Sliding Photo Collage (all 13 JPEG works) -->
+    <div class="works-marquee" aria-label="Infinite sliding gallery of completed detailing works">
+      <div class="works-track">
+        <!-- Group 1 -->
+        <div class="works-collage-group">
+          <!-- Column A: Tall Portrait -->
+          <button type="button" class="work-tile work-tall"
+            data-lightbox="assets/our%20works/IMG_20261224_19145776.jpeg"
+            data-caption="Perfect Boys Detailing &mdash; Doorstep Finish">
+            <img src="assets/our%20works/IMG_20261224_19145776.jpeg" alt="Completed doorstep car detailing showcase"
+              decoding="async" />
+            <span class="work-zoom" aria-hidden="true">&nearr;</span>
+          </button>
+
+          <!-- Column B: Stacked 2 Landscapes -->
+          <div class="work-stack">
+            <button type="button" class="work-tile work-land"
+              data-lightbox="assets/our%20works/20261207_152242.jpg.jpeg"
+              data-caption="Mirror Gloss &mdash; Doorstep Detailing">
+              <img src="assets/our%20works/20261207_152242.jpg.jpeg" alt="Glossy vehicle finish at doorstep"
+                decoding="async" />
+              <span class="work-zoom" aria-hidden="true">&nearr;</span>
+            </button>
+            <button type="button" class="work-tile work-land"
+              data-lightbox="assets/our%20works/20261116_133017.jpg.jpeg"
+              data-caption="Deep Exterior Shine &amp; Coating">
+              <img src="assets/our%20works/20261116_133017.jpg.jpeg" alt="Freshly coated car exterior shine"
+                decoding="async" />
+              <span class="work-zoom" aria-hidden="true">&nearr;</span>
+            </button>
+          </div>
+
+          <!-- Column C: Tall Portrait -->
+          <button type="button" class="work-tile work-tall"
+            data-lightbox="assets/our%20works/IMG_20261224_19150399.jpeg"
+            data-caption="Showroom Reflection &mdash; Coating Finish">
+            <img src="assets/our%20works/IMG_20261224_19150399.jpeg" alt="Mirror-like coating reflection closeup"
+              decoding="async" />
+            <span class="work-zoom" aria-hidden="true">&nearr;</span>
+          </button>
+
+          <!-- Column D: Wide Feature Landscape -->
+          <button type="button" class="work-tile work-wide" data-lightbox="assets/our%20works/20250406_161304.jpg.jpeg"
+            data-caption="Complete Doorstep Detailing Work">
+            <img src="assets/our%20works/20250406_161304.jpg.jpeg" alt="Wide shot of freshly detailed car"
+              decoding="async" />
+            <span class="work-zoom" aria-hidden="true">&nearr;</span>
+          </button>
+
+          <!-- Column E: Stacked 2 Portraits/Squares -->
+          <div class="work-stack">
+            <button type="button" class="work-tile work-land"
+              data-lightbox="assets/our%20works/IMG20261114163240.jpg.jpeg"
+              data-caption="Doorstep Paint Protection &amp; Gloss">
+              <img src="assets/our%20works/IMG20261114163240.jpg.jpeg" alt="Clean glossy vehicle after detailing"
+                decoding="async" />
+              <span class="work-zoom" aria-hidden="true">&nearr;</span>
+            </button>
+            <button type="button" class="work-tile work-land"
+              data-lightbox="assets/our%20works/20261008_142912.jpg.jpeg" data-caption="Precision Detailing Finish">
+              <img src="assets/our%20works/20261008_142912.jpg.jpeg" alt="Detailed car panel finish" decoding="async" />
+              <span class="work-zoom" aria-hidden="true">&nearr;</span>
+            </button>
+          </div>
+
+          <!-- Column F: Tall Portrait -->
+          <button type="button" class="work-tile work-tall"
+            data-lightbox="assets/our%20works/IMG_20261128_21430718.jpeg"
+            data-caption="Night Gloss Check &mdash; Coating Clarity">
+            <img src="assets/our%20works/IMG_20261128_21430718.jpeg" alt="Night reflection check after coating"
+              decoding="async" />
+            <span class="work-zoom" aria-hidden="true">&nearr;</span>
+          </button>
+
+          <!-- Column G: Stacked 2 Landscapes -->
+          <div class="work-stack">
+            <button type="button" class="work-tile work-land"
+              data-lightbox="assets/our%20works/20260816_134508.jpg.jpeg"
+              data-caption="Exterior Wash &amp; Hydrophobic Shine">
+              <img src="assets/our%20works/20260816_134508.jpg.jpeg" alt="Freshly washed vehicle outdoors"
+                decoding="async" />
+              <span class="work-zoom" aria-hidden="true">&nearr;</span>
+            </button>
+            <button type="button" class="work-tile work-land"
+              data-lightbox="assets/our%20works/IMG20261114163243.jpg.jpeg"
+              data-caption="Panel Reflection &amp; Final Wipe">
+              <img src="assets/our%20works/IMG20261114163243.jpg.jpeg" alt="Close-up panel reflection"
+                decoding="async" />
+              <span class="work-zoom" aria-hidden="true">&nearr;</span>
+            </button>
+          </div>
+
+          <!-- Column H: Tall Portrait -->
+          <button type="button" class="work-tile work-tall"
+            data-lightbox="assets/our%20works/IMG_20261125_21060882.jpeg"
+            data-caption="Deep Evening Gloss &mdash; Tiruppur">
+            <img src="assets/our%20works/IMG_20261125_21060882.jpeg" alt="Evening glossy finish showcase"
+              decoding="async" />
+            <span class="work-zoom" aria-hidden="true">&nearr;</span>
+          </button>
+
+          <!-- Column I: Stacked 2 WhatsApp Works -->
+          <div class="work-stack">
+            <button type="button" class="work-tile work-land"
+              data-lightbox="assets/our%20works/IMG-20260303-WA0010.jpg.jpeg"
+              data-caption="Customer Doorstep Delivery Finish">
+              <img src="assets/our%20works/IMG-20260303-WA0010.jpg.jpeg" alt="Finished customer car detailing"
+                decoding="async" />
+              <span class="work-zoom" aria-hidden="true">&nearr;</span>
+            </button>
+            <button type="button" class="work-tile work-land"
+              data-lightbox="assets/our%20works/IMG-20260303-WA0014.jpg.jpeg"
+              data-caption="Doorstep Clean &amp; Shine Check">
+              <img src="assets/our%20works/IMG-20260303-WA0014.jpg.jpeg" alt="Completed wash and polish inspection"
+                decoding="async" />
+              <span class="work-zoom" aria-hidden="true">&nearr;</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Group 2 (exact clone for seamless infinite right-to-left loop) -->
+        <div class="works-collage-group" aria-hidden="true">
+          <button type="button" class="work-tile work-tall" tabindex="-1"
+            data-lightbox="assets/our%20works/IMG_20261224_19145776.jpeg"
+            data-caption="Perfect Boys Detailing &mdash; Doorstep Finish">
+            <img src="assets/our%20works/IMG_20261224_19145776.jpeg" alt="" decoding="async" />
+            <span class="work-zoom">&nearr;</span>
+          </button>
+          <div class="work-stack">
+            <button type="button" class="work-tile work-land" tabindex="-1"
+              data-lightbox="assets/our%20works/20261207_152242.jpg.jpeg"
+              data-caption="Mirror Gloss &mdash; Doorstep Detailing">
+              <img src="assets/our%20works/20261207_152242.jpg.jpeg" alt="" decoding="async" />
+              <span class="work-zoom">&nearr;</span>
+            </button>
+            <button type="button" class="work-tile work-land" tabindex="-1"
+              data-lightbox="assets/our%20works/20261116_133017.jpg.jpeg"
+              data-caption="Deep Exterior Shine &amp; Coating">
+              <img src="assets/our%20works/20261116_133017.jpg.jpeg" alt="" decoding="async" />
+              <span class="work-zoom">&nearr;</span>
+            </button>
+          </div>
+          <button type="button" class="work-tile work-tall" tabindex="-1"
+            data-lightbox="assets/our%20works/IMG_20261224_19150399.jpeg"
+            data-caption="Showroom Reflection &mdash; Coating Finish">
+            <img src="assets/our%20works/IMG_20261224_19150399.jpeg" alt="" decoding="async" />
+            <span class="work-zoom">&nearr;</span>
+          </button>
+          <button type="button" class="work-tile work-wide" tabindex="-1"
+            data-lightbox="assets/our%20works/20250406_161304.jpg.jpeg" data-caption="Complete Doorstep Detailing Work">
+            <img src="assets/our%20works/20250406_161304.jpg.jpeg" alt="" decoding="async" />
+            <span class="work-zoom">&nearr;</span>
+          </button>
+          <div class="work-stack">
+            <button type="button" class="work-tile work-land" tabindex="-1"
+              data-lightbox="assets/our%20works/IMG20261114163240.jpg.jpeg"
+              data-caption="Doorstep Paint Protection &amp; Gloss">
+              <img src="assets/our%20works/IMG20261114163240.jpg.jpeg" alt="" decoding="async" />
+              <span class="work-zoom">&nearr;</span>
+            </button>
+            <button type="button" class="work-tile work-land" tabindex="-1"
+              data-lightbox="assets/our%20works/20261008_142912.jpg.jpeg" data-caption="Precision Detailing Finish">
+              <img src="assets/our%20works/20261008_142912.jpg.jpeg" alt="" decoding="async" />
+              <span class="work-zoom">&nearr;</span>
+            </button>
+          </div>
+          <button type="button" class="work-tile work-tall" tabindex="-1"
+            data-lightbox="assets/our%20works/IMG_20261128_21430718.jpeg"
+            data-caption="Night Gloss Check &mdash; Coating Clarity">
+            <img src="assets/our%20works/IMG_20261128_21430718.jpeg" alt="" decoding="async" />
+            <span class="work-zoom">&nearr;</span>
+          </button>
+          <div class="work-stack">
+            <button type="button" class="work-tile work-land" tabindex="-1"
+              data-lightbox="assets/our%20works/20260816_134508.jpg.jpeg"
+              data-caption="Exterior Wash &amp; Hydrophobic Shine">
+              <img src="assets/our%20works/20260816_134508.jpg.jpeg" alt="" decoding="async" />
+              <span class="work-zoom">&nearr;</span>
+            </button>
+            <button type="button" class="work-tile work-land" tabindex="-1"
+              data-lightbox="assets/our%20works/IMG20261114163243.jpg.jpeg"
+              data-caption="Panel Reflection &amp; Final Wipe">
+              <img src="assets/our%20works/IMG20261114163243.jpg.jpeg" alt="" decoding="async" />
+              <span class="work-zoom">&nearr;</span>
+            </button>
+          </div>
+          <button type="button" class="work-tile work-tall" tabindex="-1"
+            data-lightbox="assets/our%20works/IMG_20261125_21060882.jpeg"
+            data-caption="Deep Evening Gloss &mdash; Tiruppur">
+            <img src="assets/our%20works/IMG_20261125_21060882.jpeg" alt="" decoding="async" />
+            <span class="work-zoom">&nearr;</span>
+          </button>
+          <div class="work-stack">
+            <button type="button" class="work-tile work-land" tabindex="-1"
+              data-lightbox="assets/our%20works/IMG-20260303-WA0010.jpg.jpeg"
+              data-caption="Customer Doorstep Delivery Finish">
+              <img src="assets/our%20works/IMG-20260303-WA0010.jpg.jpeg" alt="" decoding="async" />
+              <span class="work-zoom">&nearr;</span>
+            </button>
+            <button type="button" class="work-tile work-land" tabindex="-1"
+              data-lightbox="assets/our%20works/IMG-20260303-WA0014.jpg.jpeg"
+              data-caption="Doorstep Clean &amp; Shine Check">
+              <img src="assets/our%20works/IMG-20260303-WA0014.jpg.jpeg" alt="" decoding="async" />
+              <span class="work-zoom">&nearr;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Separate Polishing Video Feature Row Below Sliding Collage -->
+    <div class="section-shell">
+      <div class="video-feature-grid reveal">
+        <!-- Left: Stacked-deck portrait polishing video player -->
+        <div class="video-deck-wrap">
+          <div class="deck-peek deck-peek-white video-peek-white" aria-hidden="true"></div>
+          <div class="deck-peek deck-peek-texture video-peek-texture" aria-hidden="true">
+            <img src="assets/red-abstract-texture.jpg" alt="" />
+          </div>
+          <div class="video-deck-card">
+            <div class="video-frame">
+              <video src="assets/our%20works/20260930_151357.mp4" controls playsinline muted loop autoplay
+                preload="metadata"
+                aria-label="Perfect Boys Detailing machine polishing video at customer doorstep"></video>
+              <span class="photo-status-pill video-live-pill">
+                <span class="badge-dot badge-dot-red"></span>
+                <span>Doorstep Machine Polishing</span>
+              </span>
+            </div>
+            <div class="deck-red-bar video-red-bar">
+              <span>Live Polishing Pass</span>
+              <span class="deck-bar-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M4.5 4.5L11.5 11.5M11.5 11.5V5.8M11.5 11.5H5.8" stroke="#110909" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <div class="video-deck-foot">
+              <svg class="mini-barcode" data-barcode aria-hidden="true"></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Detailed Description of the Polishing Process -->
+        <div class="video-copy">
+          <div class="section-eyebrow">BEHIND THE SHINE &middot; POLISHING VIDEO</div>
+          <h3 class="section-title hero-echo-title video-title">
+            <span class="title-line">Precision Machine</span>
+            <span class="title-line title-line-accent">
+              <span class="section-title-pill">polishing</span>
+              <span class="section-arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M8.5 8.5L19.5 19.5M19.5 19.5V10.5M19.5 19.5H10.5" stroke="#FFFFFF" stroke-width="2.1"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>at home.</span>
+            </span>
+          </h3>
+          <p class="section-lead">
+            Watch our gloved <strong>Perfect Boys Detailing</strong> technician work a dual-action
+            machine polisher with a soft red foam pad directly across a customer&rsquo;s bonnet right
+            at their doorstep. Even controlled passes lift dullness, light oxidation, and fine
+            swirl marks&mdash;bringing back razor-sharp cloud and sky reflections before sealing
+            the paint with wax or long-life coating.
+          </p>
+
+          <div class="video-steps-stack">
+            <article class="glass-notch-sm video-step-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <span class="tile-notch-circle" aria-hidden="true">
+                <svg viewBox="0 0 14 14" fill="none">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 12h16M12 4v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                  <circle cx="12" cy="12" r="7" stroke="#EE2026" stroke-width="1.5" />
+                </svg>
+              </div>
+              <div class="tile-copy">
+                <span class="micro-pill">01 &middot; Prep &amp; Masking</span>
+                <h4>Decontaminated Before Polishing</h4>
+                <p>Panels are thoroughly washed and wiped clean so no grit sits under the foam pad.</p>
+              </div>
+            </article>
+
+            <article class="glass-notch-sm video-step-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <span class="tile-notch-circle" aria-hidden="true">
+                <svg viewBox="0 0 14 14" fill="none">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5" />
+                  <circle cx="12" cy="12" r="3" stroke="#EE2026" stroke-width="1.7" />
+                </svg>
+              </div>
+              <div class="tile-copy">
+                <span class="micro-pill">02 &middot; Foam Pad Buffing</span>
+                <h4>Swirl-Safe Machine Refinement</h4>
+                <p>Balanced speed, pressure, and clean black-glove handling ensure uniform bonnet gloss without burn
+                  marks.</p>
+              </div>
+            </article>
+
+            <article class="glass-notch-sm video-step-tile">
+              <div class="tile-corner-cut" aria-hidden="true"></div>
+              <span class="tile-notch-circle" aria-hidden="true">
+                <svg viewBox="0 0 14 14" fill="none">
+                  <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3l2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4L12 3Z" stroke="currentColor"
+                    stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="tile-copy">
+                <span class="micro-pill micro-pill-red">03 &middot; Mirror Reflection</span>
+                <h4>Ready for Wax, Ceramic, Graphene or Borophene</h4>
+                <p>Locks in deep cloud-reflecting clarity so protection coatings bond cleanly and last up to 7 years.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="video-cta-row">
+            <button type="button" class="glass-action-tab glass-action-primary" data-book-service="Wax Polish">
+              <span>Book Polishing</span>
+              <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="currentColor" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <a href="https://wa.me/919944178327" target="_blank" rel="noopener noreferrer"
+              class="glass-action-tab glass-action-wa">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M20.5 11.9c0 4.7-3.8 8.5-8.5 8.5-1.5 0-2.9-.4-4.1-1.1L3.5 20.5l1.2-4.2A8.46 8.46 0 0 1 3.5 12C3.5 7.2 7.3 3.4 12 3.4s8.5 3.8 8.5 8.5Z"
+                  stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                <path
+                  d="M9.4 8.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.8-.9 2s.9 2.4 1 2.5c.1.2 1.7 2.7 4.2 3.7 2.1.8 2.5.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.8c-.1.1-.2.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4 0-.1 0-.3-.1-.4l-.7-1.6Z"
+                  fill="currentColor" />
+              </svg>
+              <span>Ask on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       TESTIMONIALS — FROSTED GLASS REVIEW TILES
+       ========================================= -->
+  <section class="site-section studio-bg testimonials-section" id="testimonials">
+    <div class="section-shell">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-eyebrow">GOOGLE REVIEWS &middot; 4.8 &#9733; (24 REVIEWS)</div>
+          <h2 class="section-title hero-echo-title">
+            <span class="title-line">What Our Customers</span>
+            <span class="title-line title-line-accent">
+              <span>are</span>
+              <span class="section-title-pill">saying.</span>
+              <span class="section-arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M8.5 8.5L19.5 19.5M19.5 19.5V10.5M19.5 19.5H10.5" stroke="#FFFFFF" stroke-width="2.1"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </span>
+          </h2>
+        </div>
+        <a href="https://share.google/C8ZGioxuTZsaTXp29" target="_blank" rel="noopener noreferrer"
+          class="outline-pill-btn">
+          4.8 &#9733; on Google (24 Reviews) &nearr;
+        </a>
+      </div>
+    </div>
+
+    <div class="review-marquee" aria-label="Verified Google reviews for Perfect Boys Detailing Tiruppur">
+      <div class="review-track">
+        <div class="review-group">
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut" aria-hidden="true"></div>
+            <span class="tile-notch-circle" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="micro-pill">Graphene Coating</span>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Overall good experience with grapheme coating output is good as expected and doorstep detailing
+              work helps us to monitor the work they are doing infront of us which experience we will not get in
+              shops&rdquo;</p>
+            <footer class="review-foot">
+              <span class="review-avatar">KB</span>
+              <div><strong>Karthikeyan Balasubramaniyam</strong><span>Google Review &middot; a month ago</span></div>
+            </footer>
+          </article>
+
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut" aria-hidden="true"></div>
+            <span class="tile-notch-circle" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="micro-pill">Borophene Coating</span>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Excellent service by Perfect Boys Detailing! Got borophene coating done for my car yesterday, and
+              I&rsquo;m extremely happy with the results. Highly professional, great quality, and excellent attention to
+              detail.&rdquo;</p>
+            <footer class="review-foot">
+              <span class="review-avatar">MS</span>
+              <div><strong>Mahirakshan S</strong><span>Google Review &middot; 2 months ago</span></div>
+            </footer>
+          </article>
+
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut" aria-hidden="true"></div>
+            <span class="tile-notch-circle" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="micro-pill">Borophene &middot; Seltos</span>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Got Kovalent Borophene coating done on my Kia Seltos and had a great experience! The service was
+              professional, neat, and the attention to detail was impressive. Very happy with the overall finish and
+              service.&rdquo;</p>
+            <footer class="review-foot">
+              <span class="review-avatar">SN</span>
+              <div><strong>Sabari Nivash</strong><span>Google Review &middot; a month ago</span></div>
+            </footer>
+          </article>
+
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut" aria-hidden="true"></div>
+            <span class="tile-notch-circle" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="micro-pill">10H Borophene</span>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;They spent hours doing proper decontamination and paint correction before even touching the
+              coating. The gloss is like a mirror, and water just sheets right off instantly.&rdquo;</p>
+            <footer class="review-foot">
+              <span class="review-avatar">AV</span>
+              <div><strong>Arunchakkaravarthy V</strong><span>Local Guide &middot; 3 months ago</span></div>
+            </footer>
+          </article>
+
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut" aria-hidden="true"></div>
+            <span class="tile-notch-circle" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="micro-pill">Car Coating</span>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;He done the car coating neatly and in detail. I surprised by the final finish. I recommend to my
+              friends&rdquo;</p>
+            <footer class="review-foot">
+              <span class="review-avatar">SK</span>
+              <div><strong>Sathish Kumar</strong><span>Local Guide &middot; 5 months ago</span></div>
+            </footer>
+          </article>
+
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut" aria-hidden="true"></div>
+            <span class="tile-notch-circle" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="micro-pill">Doorstep Service</span>
+            <div class="review-stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span
+                class="star-muted">&#9733;</span></div>
+            <p>&ldquo;Great experience.. best service at best rate&rdquo;</p>
+            <footer class="review-foot">
+              <span class="review-avatar">KS</span>
+              <div><strong>Kavin Suria</strong><span>Local Guide &middot; 5 months ago</span></div>
+            </footer>
+          </article>
+
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut" aria-hidden="true"></div>
+            <span class="tile-notch-circle" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="micro-pill">Quick Response</span>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Quick response and best service done.....&rdquo;</p>
+            <footer class="review-foot">
+              <span class="review-avatar">DR</span>
+              <div><strong>Dharma Raj</strong><span>Google Review &middot; 5 months ago</span></div>
+            </footer>
+          </article>
+
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut" aria-hidden="true"></div>
+            <span class="tile-notch-circle" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="micro-pill">Borophene &middot; Ather</span>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Recently got Borophene coating for my Ather. Im really happy with the final output. The team are
+              very punctual, professional and very knowledgeable to their work. Especially the service is very cost
+              effective.&rdquo;</p>
+            <footer class="review-foot">
+              <span class="review-avatar">MK</span>
+              <div><strong>Maheshkumar S</strong><span>Google Review &middot; 6 months ago</span></div>
+            </footer>
+          </article>
+        </div>
+
+        <div class="review-group" aria-hidden="true">
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut"></div>
+            <span class="tile-notch-circle"><svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></span>
+            <span class="micro-pill">Graphene Coating</span>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Overall good experience with grapheme coating output is good as expected and doorstep detailing
+              work helps us to monitor the work they are doing infront of us which experience we will not get in
+              shops&rdquo;</p>
+            <footer class="review-foot"><span class="review-avatar">KB</span>
+              <div><strong>Karthikeyan Balasubramaniyam</strong><span>Google Review &middot; a month ago</span></div>
+            </footer>
+          </article>
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut"></div>
+            <span class="tile-notch-circle"><svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></span>
+            <span class="micro-pill">Borophene Coating</span>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Excellent service by Perfect Boys Detailing! Got borophene coating done for my car yesterday, and
+              I&rsquo;m extremely happy with the results. Highly professional, great quality, and excellent attention to
+              detail.&rdquo;</p>
+            <footer class="review-foot"><span class="review-avatar">MS</span>
+              <div><strong>Mahirakshan S</strong><span>Google Review &middot; 2 months ago</span></div>
+            </footer>
+          </article>
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut"></div>
+            <span class="tile-notch-circle"><svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></span>
+            <span class="micro-pill">Borophene &middot; Seltos</span>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Got Kovalent Borophene coating done on my Kia Seltos and had a great experience! The service was
+              professional, neat, and the attention to detail was impressive. Very happy with the overall finish and
+              service.&rdquo;</p>
+            <footer class="review-foot"><span class="review-avatar">SN</span>
+              <div><strong>Sabari Nivash</strong><span>Google Review &middot; a month ago</span></div>
+            </footer>
+          </article>
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut"></div>
+            <span class="tile-notch-circle"><svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></span>
+            <span class="micro-pill">10H Borophene</span>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;They spent hours doing proper decontamination and paint correction before even touching the
+              coating. The gloss is like a mirror, and water just sheets right off instantly.&rdquo;</p>
+            <footer class="review-foot"><span class="review-avatar">AV</span>
+              <div><strong>Arunchakkaravarthy V</strong><span>Local Guide &middot; 3 months ago</span></div>
+            </footer>
+          </article>
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut"></div>
+            <span class="tile-notch-circle"><svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></span>
+            <span class="micro-pill">Car Coating</span>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;He done the car coating neatly and in detail. I surprised by the final finish. I recommend to my
+              friends&rdquo;</p>
+            <footer class="review-foot"><span class="review-avatar">SK</span>
+              <div><strong>Sathish Kumar</strong><span>Local Guide &middot; 5 months ago</span></div>
+            </footer>
+          </article>
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut"></div>
+            <span class="tile-notch-circle"><svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></span>
+            <span class="micro-pill">Doorstep Service</span>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;<span class="star-muted">&#9733;</span></div>
+            <p>&ldquo;Great experience.. best service at best rate&rdquo;</p>
+            <footer class="review-foot"><span class="review-avatar">KS</span>
+              <div><strong>Kavin Suria</strong><span>Local Guide &middot; 5 months ago</span></div>
+            </footer>
+          </article>
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut"></div>
+            <span class="tile-notch-circle"><svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></span>
+            <span class="micro-pill">Quick Response</span>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Quick response and best service done.....&rdquo;</p>
+            <footer class="review-foot"><span class="review-avatar">DR</span>
+              <div><strong>Dharma Raj</strong><span>Google Review &middot; 5 months ago</span></div>
+            </footer>
+          </article>
+          <article class="glass-notch-sm review-card">
+            <div class="tile-corner-cut"></div>
+            <span class="tile-notch-circle"><svg viewBox="0 0 14 14" fill="none">
+                <path d="M3.8 10.2L10.2 3.8M10.2 3.8H5.2M10.2 3.8V8.8" stroke="#EE2026" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg></span>
+            <span class="micro-pill">Borophene &middot; Ather</span>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Recently got Borophene coating for my Ather. Im really happy with the final output. The team are
+              very punctual, professional and very knowledgeable to their work. Especially the service is very cost
+              effective.&rdquo;</p>
+            <footer class="review-foot"><span class="review-avatar">MK</span>
+              <div><strong>Maheshkumar S</strong><span>Google Review &middot; 6 months ago</span></div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       CONTACT & INQUIRY — STACKED DECK FORM
+       ========================================= -->
+  <section class="site-section studio-bg-alt contact-section" id="contact">
+    <div class="section-shell">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="section-eyebrow">GET IN TOUCH</div>
+          <h2 class="section-title hero-echo-title">
+            <span class="title-line">Ready for a Showroom</span>
+            <span class="title-line title-line-accent">
+              <span class="section-title-pill">Doorstep</span>
+              <span class="section-arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M8.5 8.5L19.5 19.5M19.5 19.5V10.5M19.5 19.5H10.5" stroke="#FFFFFF" stroke-width="2.1"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>shine?</span>
+            </span>
+          </h2>
+          <p class="section-lead">
+            Reach out for doorstep car washes, Graphene/Ceramic/Borophene coating quotes, or
+            society fleet bookings.
+          </p>
+
+          <div class="contact-cards">
+            <div class="glass-tile contact-item">
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6.5 4h3l1.5 4.2-2 1.8a12 12 0 0 0 5 5l1.8-2L20 14.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4Z"
+                    stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <span>Phone / WhatsApp</span>
+                <strong><a href="tel:+919944178327" class="contact-link">9944178327</a>, <a href="tel:+916374047436"
+                    class="contact-link">6374047436</a></strong>
+              </div>
+            </div>
+
+            <div class="glass-tile contact-item">
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5.5" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M4 7.5l8 5.5 8-5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <span>Email</span>
+                <strong><a href="mailto:perfectboysdetailing@gmail.com"
+                    class="contact-link">perfectboysdetailing@gmail.com</a></strong>
+              </div>
+            </div>
+
+            <div class="glass-tile contact-item">
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"
+                    stroke-linejoin="round" />
+                  <circle cx="12" cy="11" r="2" fill="#EE2026" />
+                </svg>
+              </div>
+              <div>
+                <span>Service Areas</span>
+                <strong>All Over Tamil Nadu</strong>
+              </div>
+            </div>
+
+            <div class="glass-tile contact-item">
+              <div class="tile-icon-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M12 7.5V12l3 2" stroke="#EE2026" stroke-width="1.6" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <span>Business Hours</span>
+                <strong>Mon &ndash; Sun: 9:00 AM &ndash; 6:00 PM</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-quick-actions">
+            <button type="button" class="glass-action-tab glass-action-primary" data-modal="book">
+              <span>Book Doorstep Slot</span>
+              <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5.2M10.5 3.5V8.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <a href="https://wa.me/919944178327" target="_blank" rel="noopener noreferrer" class="glass-action-tab glass-action-wa">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20.5 11.9c0 4.7-3.8 8.5-8.5 8.5-1.5 0-2.9-.4-4.1-1.1L3.5 20.5l1.2-4.2A8.46 8.46 0 0 1 3.5 12C3.5 7.2 7.3 3.4 12 3.4s8.5 3.8 8.5 8.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                <path d="M9.4 8.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.8-.9 2s.9 2.4 1 2.5c.1.2 1.7 2.7 4.2 3.7 2.1.8 2.5.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.8c-.1.1-.2.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4 0-.1 0-.3-.1-.4l-.7-1.6Z" fill="currentColor" />
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Stacked-deck dark inquiry form matching Hero right card -->
+        <div class="form-deck-wrap reveal">
+          <div class="deck-peek deck-peek-white form-peek-white" aria-hidden="true"></div>
+          <div class="deck-peek deck-peek-texture form-peek-texture" aria-hidden="true">
+            <img src="assets/red-abstract-texture.jpg" alt="" />
+          </div>
+          <form class="contact-form-card" id="contactForm">
+            <div class="deck-red-bar form-red-bar">
+              <span>Send an Inquiry</span>
+              <span class="deck-bar-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M4.5 4.5L11.5 11.5M11.5 11.5V5.8M11.5 11.5H5.8" stroke="#110909" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <div class="form-inner">
+              <p class="form-sub">We&rsquo;ll confirm availability and exact pricing for your car right away.</p>
+              <div class="form-row">
+                <label>
+                  Your Name
+                  <input type="text" name="name" placeholder="Full name" autocomplete="name" required />
+                </label>
+                <label>
+                  Phone Number
+                  <input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel" required />
+                </label>
+              </div>
+              <label>
+                Select a Service
+                <select name="service" required>
+                  <option value="Water Wash">Water Wash &mdash; ₹499</option>
+                  <option value="Wax Polish">Wax Polish &mdash; ₹299</option>
+                  <option value="Teflon Coating">Teflon Coating &mdash; Starting from ₹2,999</option>
+                  <option value="Interior Detailing">Interior Detailing &mdash; ₹1,999</option>
+                  <option value="Premium Interior Detailing">Premium Interior Detailing &mdash; ₹3,499</option>
+                  <option value="Headlight Polish">Headlight Polish &mdash; ₹699</option>
+                  <option value="Windshield Polish + Rain Repellent">Windshield Polish + Rain Repellent &mdash; ₹1,499
+                    (2 mo warranty)</option>
+                  <option value="Nano Crystal Coating">Nano Crystal Coating &mdash; ₹8,999 (1 yr warranty)</option>
+                  <option value="Ceramic Coating">Ceramic Coating &mdash; Starting from ₹11,999 (2&ndash;3 yr warranty)
+                  </option>
+                  <option value="Graphene Coating">Graphene Coating &mdash; ₹13,999 (5 yr warranty)</option>
+                  <option value="Borophene Coating">Borophene Coating &mdash; ₹14,999 (7 yr warranty)</option>
+                  <option value="Floor Mats">Floor Mats &mdash; Starting from ₹3,999</option>
+                  <option value="Other (50+ Services)">Other &mdash; Request from 50+ Services</option>
+                </select>
+              </label>
+              <label>
+                Your Message
+                <textarea name="message" rows="3" placeholder="Car model, area, and preferred day..."></textarea>
+              </label>
+              <button type="submit" class="primary-cta">Send Message &nearr;</button>
+              <svg class="mini-barcode form-barcode" data-barcode aria-hidden="true"></svg>
+              <div class="form-feedback" id="contactFeedback" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FOOTER
+       ========================================= -->
+  <footer class="site-footer">
+    <div class="section-shell footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 3L27.5 9.6V22.4L16 29L4.5 22.4V9.6L16 3Z" stroke="#EE2026" stroke-width="2.2"
+              stroke-linejoin="round" />
+            <path d="M16 8.5L21 16L16 23.5L11 16L16 8.5Z" fill="#EE2026" />
+          </svg>
+          <span class="brand-wordmark">PERFECT BOYS</span>
+        </a>
+        <p>
+          Eco-friendly doorstep car wash and Graphene, Ceramic &amp; Borophene detailing&mdash;crafted
+          for real protection and mirror gloss.
+        </p>
+        <svg class="mini-barcode footer-barcode" data-barcode aria-hidden="true"></svg>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services &amp; Pricing</a>
+        <a href="#why-us">Why Choose Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Services</h4>
+        <a href="#services">Water Wash &amp; Wax</a>
+        <a href="#services">Interior Detailing</a>
+        <a href="#services">Teflon &amp; Nano Crystal</a>
+        <a href="#services">Ceramic &amp; Graphene</a>
+        <a href="#services">Borophene &amp; 50+ More</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <a href="tel:+919944178327">+91 99441 78327</a>
+        <a href="tel:+916374047436">+91 63740 47436</a>
+        <a href="mailto:perfectboysdetailing@gmail.com">Email Us</a>
+        <a href="https://wa.me/919944178327" target="_blank" rel="noopener noreferrer">WhatsApp Support</a>
+        <a href="https://share.google/C8ZGioxuTZsaTXp29" target="_blank" rel="noopener noreferrer">Google Reviews (4.8&#9733;)</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="section-shell footer-bottom-inner">
+        <span>&copy; 2026 Perfect Boys Detailing. All rights reserved.</span>
+        <span>Doorstep Eco-Friendly Auto Care</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Glass WhatsApp Circle matching Hero menu-btn aesthetic -->
+  <a href="https://wa.me/919944178327" target="_blank" rel="noopener noreferrer" class="wa-fab"
+    aria-label="Contact Perfect Boys Detailing on WhatsApp">
+    <span class="wa-dot" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M20.5 11.9c0 4.7-3.8 8.5-8.5 8.5-1.5 0-2.9-.4-4.1-1.1L3.5 20.5l1.2-4.2A8.46 8.46 0 0 1 3.5 12C3.5 7.2 7.3 3.4 12 3.4s8.5 3.8 8.5 8.5Z"
+        stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+      <path
+        d="M9.4 8.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.8-.9 2s.9 2.4 1 2.5c.1.2 1.7 2.7 4.2 3.7 2.1.8 2.5.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.8c-.1.1-.2.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4 0-.1 0-.3-.1-.4l-.7-1.6Z"
+        fill="currentColor" />
+    </svg>
+  </a>
+
+  <!-- Slide-over Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="Menu" data-lenis-prevent>
+    <div class="drawer-head">
+      <span class="brand-wordmark">PERFECT BOYS</span>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+    </div>
+    <p class="drawer-sub">Doorstep luxury detailing engineered for mirror-gloss perfection.</p>
+    <div class="drawer-links">
+      <a href="#home" class="drawer-link" data-drawer-nav>
+        <span>Home</span>
+        <span class="drawer-arrow">&nearr;</span>
+      </a>
+      <a href="#about" class="drawer-link" data-drawer-nav>
+        <span>About Us</span>
+        <span class="drawer-arrow">&nearr;</span>
+      </a>
+      <a href="#services" class="drawer-link" data-drawer-nav>
+        <span>Services &amp; Pricing</span>
+        <span class="drawer-arrow">&nearr;</span>
+      </a>
+      <a href="#why-us" class="drawer-link" data-drawer-nav>
+        <span>Why Choose Us</span>
+        <span class="drawer-arrow">&nearr;</span>
+      </a>
+      <a href="#gallery" class="drawer-link" data-drawer-nav>
+        <span>Our Work Gallery</span>
+        <span class="drawer-arrow">&nearr;</span>
+      </a>
+      <a href="#testimonials" class="drawer-link" data-drawer-nav>
+        <span>Testimonials</span>
+        <span class="drawer-arrow">&nearr;</span>
+      </a>
+      <a href="#contact" class="drawer-link" data-drawer-nav>
+        <span>Contact</span>
+        <span class="drawer-arrow">&nearr;</span>
+      </a>
+      <button type="button" class="drawer-link drawer-link-accent" data-modal="book">
+        <span>Book a Slot</span>
+        <span class="drawer-arrow">&nearr;</span>
+      </button>
+    </div>
+    <div class="drawer-foot">
+      <div>Daily &middot; 9:00 AM &ndash; 6:00 PM</div>
+      <div>We come to your driveway, fully equipped.</div>
+    </div>
+  </aside>
+
+  <!-- Shared Dark-Glass Interactive Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" data-lenis-prevent>
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close dialog">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="vendor/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
