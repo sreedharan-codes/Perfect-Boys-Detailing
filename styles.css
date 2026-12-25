@@ -3876,3 +3876,32 @@ body.is-loading .hero-stage {
     min-height: 240px;
   }
 }
+
+/* =========================================
+   UPDATED OFFICIAL BRAND LOGO
+   Seamless blend into obsidian dark surfaces
+   ========================================= */
+.brand-logo-img {
+  display: block;
+  height: clamp(60px, 4.9vw, 74px);
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.22s ease;
+}
+
+.brand:hover .brand-logo-img {
+  transform: scale(1.04);
+}
+
+.brand-logo-footer {
+  height: 108px;
+}
+
+.brand-logo-drawer {
+  height: 68px;
+}
+
+/* Keep navbar height sleek around the emblem logo */
+.navbar {
+  padding-top: clamp(12px, 1.6vw, 20px);
+}
