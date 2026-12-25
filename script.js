@@ -342,12 +342,16 @@ function buildBookModal(preselectedService = "Water Wash") {
         <input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel" required />
       </label>
       <label>
+        Email (Optional)
+        <input type="email" name="email" placeholder="you@example.com" autocomplete="email" />
+      </label>
+      <label>
         Select Service
         <select name="package" id="modalServiceSelect">${options}</select>
       </label>
       <label>
         Car Model / Location / Notes (Optional)
-        <input type="text" name="address" placeholder="Car model, area &amp; preferred time" />
+        <input type="text" name="address" placeholder="Car model, area &amp; preferred time" autocomplete="street-address" />
       </label>
       <button type="submit" class="primary-cta">Confirm Booking Request &nearr;</button>
     </form>
@@ -446,14 +450,15 @@ function escapeHtml(value) {
     .replace(/"/g, "&quot;");
 }
 
-function buildBookingLinks({ refId, name, phone, service, price, notes, source }) {
+function buildBookingLinks({ refId, name, phone, email, service, price, notes, source }) {
   const lines = [
     `*New ${source} — Perfect Boys Detailing*`,
     `Booking ID: ${refId}`,
     `Name: ${name}`,
-    `Phone: ${phone}`,
-    `Service: ${service} (${price})`
+    `Phone: ${phone}`
   ];
+  if (email) lines.push(`Email: ${email}`);
+  lines.push(`Service: ${service} (${price})`);
   if (notes) lines.push(`Details: ${notes}`);
   lines.push("", "Please confirm my doorstep slot. Thank you!");
 
@@ -465,22 +470,39 @@ function buildBookingLinks({ refId, name, phone, service, price, notes, source }
   return { plainText, waUrl, mailUrl };
 }
 
-function renderBookingReceipt({ refId, name, phone, service, price, notes, waUrl, mailUrl }) {
+function renderBookingReceipt({ refId, name, phone, email, service, price, notes, waUrl, mailUrl, apiResult }) {
+  const sentBoth = apiResult && apiResult.ownerSent && apiResult.customerSent;
+  const sentPartial = apiResult && (apiResult.ownerSent || apiResult.customerSent) && !sentBoth;
+
+  let statusLabel = "WhatsApp Ready";
+  let titleText = `Booking details ready, ${escapeHtml(name)}!`;
+  let subText = `Silent WhatsApp API isn&rsquo;t connected yet &mdash; tap <strong>Send on WhatsApp</strong> below to notify <strong>9944178327</strong> immediately and keep your receipt.`;
+
+  if (sentBoth) {
+    statusLabel = "Sent Silently";
+    titleText = `Booking confirmed, ${escapeHtml(name)}!`;
+    subText = `WhatsApp alert sent to our team (<strong>9944178327</strong>) and confirmation sent to <strong>${escapeHtml(phone)}</strong>.`;
+  } else if (sentPartial) {
+    statusLabel = "Partially Sent";
+    titleText = `Booking received, ${escapeHtml(name)}!`;
+    subText = apiResult.ownerSent
+      ? `Alert sent to our team (<strong>9944178327</strong>). We&rsquo;ll reach out to <strong>${escapeHtml(phone)}</strong> shortly to confirm your slot.`
+      : `Confirmation sent to <strong>${escapeHtml(phone)}</strong>. Tap below if you&rsquo;d also like to message our team directly.`;
+  }
+
   return `
     <div class="book-receipt">
       <div class="receipt-head">
         <span class="micro-pill micro-pill-red">${escapeHtml(refId)}</span>
-        <span class="receipt-status"><span class="badge-dot"></span>WhatsApp Ready</span>
+        <span class="receipt-status"><span class="badge-dot"></span>${statusLabel}</span>
       </div>
-      <h3 class="receipt-title">Booking details ready, ${escapeHtml(name)}!</h3>
-      <p class="receipt-sub">
-        WhatsApp opened to <strong>9944178327</strong> with your booking pre-filled&mdash;just tap
-        <strong>Send</strong> to notify our team and keep your confirmation copy in the chat.
-      </p>
+      <h3 class="receipt-title">${titleText}</h3>
+      <p class="receipt-sub">${subText}</p>
       <div class="receipt-rows">
         <div><span>Service</span><strong>${escapeHtml(service)}</strong></div>
         <div><span>Rate</span><strong>${escapeHtml(price)}</strong></div>
         <div><span>Phone</span><strong>${escapeHtml(phone)}</strong></div>
+        ${email ? `<div><span>Email</span><strong>${escapeHtml(email)}</strong></div>` : ""}
         ${notes ? `<div><span>Details</span><strong>${escapeHtml(notes)}</strong></div>` : ""}
       </div>
       <div class="receipt-actions">
@@ -489,7 +511,7 @@ function renderBookingReceipt({ refId, name, phone, service, price, notes, waUrl
             <path d="M20.5 11.9c0 4.7-3.8 8.5-8.5 8.5-1.5 0-2.9-.4-4.1-1.1L3.5 20.5l1.2-4.2A8.46 8.46 0 0 1 3.5 12C3.5 7.2 7.3 3.4 12 3.4s8.5 3.8 8.5 8.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
             <path d="M9.4 8.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.8-.9 2s.9 2.4 1 2.5c.1.2 1.7 2.7 4.2 3.7 2.1.8 2.5.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.8c-.1.1-.2.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4 0-.1 0-.3-.1-.4l-.7-1.6Z" fill="currentColor" />
           </svg>
-          <span>Send on WhatsApp</span>
+          <span>${sentBoth ? "Open Chat" : "Send on WhatsApp"}</span>
         </a>
         <a href="${mailUrl}" class="glass-action-tab glass-action-call">
           <span>Email Backup</span>
@@ -499,6 +521,19 @@ function renderBookingReceipt({ refId, name, phone, service, price, notes, waUrl
       <p class="receipt-foot">Daily 9:00 AM &ndash; 6:00 PM &middot; Call: 9944178327 / 6374047436</p>
     </div>
   `;
+}
+
+async function submitBookingSilently(payload) {
+  try {
+    const res = await fetch("/api/book", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    return await res.json().catch(() => ({ ok: false }));
+  } catch {
+    return { ok: false, configured: false };
+  }
 }
 
 function wireCopyReceipt(container, plainText) {
@@ -535,11 +570,18 @@ function openModal(type, preselectedService = "Water Wash") {
 
   const form = document.getElementById("bookForm");
   if (form) {
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
+      const submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending booking...";
+      }
+
       const data = new FormData(form);
       const name = String(data.get("name") || "").trim();
       const phone = String(data.get("phone") || "").trim();
+      const email = String(data.get("email") || "").trim();
       const service = String(data.get("package") || "Water Wash");
       const notes = String(data.get("address") || "").trim();
       const price = serviceCatalog[service] || "Custom Quote";
@@ -549,22 +591,35 @@ function openModal(type, preselectedService = "Water Wash") {
         refId,
         name,
         phone,
+        email,
         service,
         price,
         notes,
         source: "Booking Request"
       });
 
-      window.open(waUrl, "_blank", "noopener,noreferrer");
+      const apiResult = await submitBookingSilently({
+        refId,
+        name,
+        phone,
+        email,
+        service,
+        price,
+        notes,
+        source: "Booking Request"
+      });
+
       form.outerHTML = renderBookingReceipt({
         refId,
         name,
         phone,
+        email,
         service,
         price,
         notes,
         waUrl,
-        mailUrl
+        mailUrl,
+        apiResult
       });
       wireCopyReceipt(modalContent, plainText);
     });
@@ -627,15 +682,23 @@ document.querySelectorAll("[data-drawer-nav]").forEach((link) => {
   link.addEventListener("click", () => setDrawer(false));
 });
 
-// Contact inquiry form submission → instant WhatsApp + confirmation receipt
+// Contact inquiry form submission → silent /api/book WhatsApp Cloud API + receipt fallback
 const contactForm = document.getElementById("contactForm");
 const contactFeedback = document.getElementById("contactFeedback");
 if (contactForm && contactFeedback) {
-  contactForm.addEventListener("submit", (e) => {
+  contactForm.addEventListener("submit", async (e) => {
     e.preventDefault();
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+    const origLabel = submitBtn ? submitBtn.textContent : "";
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+    }
+
     const data = new FormData(contactForm);
     const name = String(data.get("name") || "").trim();
     const phone = String(data.get("phone") || "").trim();
+    const email = String(data.get("email") || "").trim();
     const service = String(data.get("service") || "Water Wash");
     const notes = String(data.get("message") || "").trim();
     const price = serviceCatalog[service] || "Custom Quote";
@@ -645,25 +708,43 @@ if (contactForm && contactFeedback) {
       refId,
       name,
       phone,
+      email,
       service,
       price,
       notes,
       source: "Inquiry"
     });
 
-    window.open(waUrl, "_blank", "noopener,noreferrer");
+    const apiResult = await submitBookingSilently({
+      refId,
+      name,
+      phone,
+      email,
+      service,
+      price,
+      notes,
+      source: "Inquiry"
+    });
+
     contactFeedback.innerHTML = renderBookingReceipt({
       refId,
       name,
       phone,
+      email,
       service,
       price,
       notes,
       waUrl,
-      mailUrl
+      mailUrl,
+      apiResult
     });
     wireCopyReceipt(contactFeedback, plainText);
     contactForm.reset();
+
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = origLabel;
+    }
   });
 }
 
