@@ -435,6 +435,88 @@ const modalTemplates = {
   `
 };
 
+const OWNER_WA = "919944178327";
+const OWNER_EMAIL = "perfectboysdetailing@gmail.com";
+
+function escapeHtml(value) {
+  return String(value || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function buildBookingLinks({ refId, name, phone, service, price, notes, source }) {
+  const lines = [
+    `*New ${source} — Perfect Boys Detailing*`,
+    `Booking ID: ${refId}`,
+    `Name: ${name}`,
+    `Phone: ${phone}`,
+    `Service: ${service} (${price})`
+  ];
+  if (notes) lines.push(`Details: ${notes}`);
+  lines.push("", "Please confirm my doorstep slot. Thank you!");
+
+  const plainText = lines.join("\n").replace(/\*/g, "");
+  const waUrl = `https://wa.me/${OWNER_WA}?text=${encodeURIComponent(lines.join("\n"))}`;
+  const mailSubject = `${source} ${refId} — ${service}`;
+  const mailUrl = `mailto:${OWNER_EMAIL}?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(plainText)}`;
+
+  return { plainText, waUrl, mailUrl };
+}
+
+function renderBookingReceipt({ refId, name, phone, service, price, notes, waUrl, mailUrl }) {
+  return `
+    <div class="book-receipt">
+      <div class="receipt-head">
+        <span class="micro-pill micro-pill-red">${escapeHtml(refId)}</span>
+        <span class="receipt-status"><span class="badge-dot"></span>WhatsApp Ready</span>
+      </div>
+      <h3 class="receipt-title">Booking details ready, ${escapeHtml(name)}!</h3>
+      <p class="receipt-sub">
+        WhatsApp opened to <strong>9944178327</strong> with your booking pre-filled&mdash;just tap
+        <strong>Send</strong> to notify our team and keep your confirmation copy in the chat.
+      </p>
+      <div class="receipt-rows">
+        <div><span>Service</span><strong>${escapeHtml(service)}</strong></div>
+        <div><span>Rate</span><strong>${escapeHtml(price)}</strong></div>
+        <div><span>Phone</span><strong>${escapeHtml(phone)}</strong></div>
+        ${notes ? `<div><span>Details</span><strong>${escapeHtml(notes)}</strong></div>` : ""}
+      </div>
+      <div class="receipt-actions">
+        <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="glass-action-tab glass-action-wa">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 11.9c0 4.7-3.8 8.5-8.5 8.5-1.5 0-2.9-.4-4.1-1.1L3.5 20.5l1.2-4.2A8.46 8.46 0 0 1 3.5 12C3.5 7.2 7.3 3.4 12 3.4s8.5 3.8 8.5 8.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+            <path d="M9.4 8.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.8-.9 2s.9 2.4 1 2.5c.1.2 1.7 2.7 4.2 3.7 2.1.8 2.5.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.8c-.1.1-.2.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4 0-.1 0-.3-.1-.4l-.7-1.6Z" fill="currentColor" />
+          </svg>
+          <span>Send on WhatsApp</span>
+        </a>
+        <a href="${mailUrl}" class="glass-action-tab glass-action-call">
+          <span>Email Backup</span>
+        </a>
+        <button type="button" class="receipt-copy-btn" data-copy-receipt>Copy Receipt</button>
+      </div>
+      <p class="receipt-foot">Daily 9:00 AM &ndash; 6:00 PM &middot; Call: 9944178327 / 6374047436</p>
+    </div>
+  `;
+}
+
+function wireCopyReceipt(container, plainText) {
+  const btn = container.querySelector("[data-copy-receipt]");
+  if (!btn) return;
+  btn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(plainText);
+      btn.textContent = "Copied!";
+      setTimeout(() => {
+        btn.textContent = "Copy Receipt";
+      }, 1800);
+    } catch {
+      btn.textContent = "Copy manually";
+    }
+  });
+}
+
 function openModal(type, preselectedService = "Water Wash") {
   const html =
     type === "book" ? buildBookModal(preselectedService) : modalTemplates[type];
@@ -456,14 +538,35 @@ function openModal(type, preselectedService = "Water Wash") {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const data = new FormData(form);
-      const pkg = String(data.get("package") || "Car Detailing");
-      form.outerHTML = `
-        <div class="book-success">
-          <strong>Booking request received, ${String(data.get("name") || "friend")}!</strong><br />
-          Service: <em>${pkg}</em><br />
-          Our team will call or WhatsApp <strong>${String(data.get("phone") || "")}</strong> shortly to confirm your slot.
-        </div>
-      `;
+      const name = String(data.get("name") || "").trim();
+      const phone = String(data.get("phone") || "").trim();
+      const service = String(data.get("package") || "Water Wash");
+      const notes = String(data.get("address") || "").trim();
+      const price = serviceCatalog[service] || "Custom Quote";
+      const refId = `PB-${Math.floor(1000 + Math.random() * 9000)}`;
+
+      const { plainText, waUrl, mailUrl } = buildBookingLinks({
+        refId,
+        name,
+        phone,
+        service,
+        price,
+        notes,
+        source: "Booking Request"
+      });
+
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+      form.outerHTML = renderBookingReceipt({
+        refId,
+        name,
+        phone,
+        service,
+        price,
+        notes,
+        waUrl,
+        mailUrl
+      });
+      wireCopyReceipt(modalContent, plainText);
     });
   }
 }
@@ -524,14 +627,42 @@ document.querySelectorAll("[data-drawer-nav]").forEach((link) => {
   link.addEventListener("click", () => setDrawer(false));
 });
 
-// Contact inquiry form submission feedback
+// Contact inquiry form submission → instant WhatsApp + confirmation receipt
 const contactForm = document.getElementById("contactForm");
 const contactFeedback = document.getElementById("contactFeedback");
 if (contactForm && contactFeedback) {
   contactForm.addEventListener("submit", (e) => {
     e.preventDefault();
     const data = new FormData(contactForm);
-    contactFeedback.textContent = `Thanks, ${String(data.get("name") || "")}! Your inquiry for ${String(data.get("service"))} has been logged. Connect your backend or WhatsApp link to receive live leads.`;
+    const name = String(data.get("name") || "").trim();
+    const phone = String(data.get("phone") || "").trim();
+    const service = String(data.get("service") || "Water Wash");
+    const notes = String(data.get("message") || "").trim();
+    const price = serviceCatalog[service] || "Custom Quote";
+    const refId = `PB-${Math.floor(1000 + Math.random() * 9000)}`;
+
+    const { plainText, waUrl, mailUrl } = buildBookingLinks({
+      refId,
+      name,
+      phone,
+      service,
+      price,
+      notes,
+      source: "Inquiry"
+    });
+
+    window.open(waUrl, "_blank", "noopener,noreferrer");
+    contactFeedback.innerHTML = renderBookingReceipt({
+      refId,
+      name,
+      phone,
+      service,
+      price,
+      notes,
+      waUrl,
+      mailUrl
+    });
+    wireCopyReceipt(contactFeedback, plainText);
     contactForm.reset();
   });
 }

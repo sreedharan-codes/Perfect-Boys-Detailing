@@ -3905,3 +3905,113 @@ body.is-loading .hero-stage {
 .navbar {
   padding-top: clamp(12px, 1.6vw, 20px);
 }
+
+/* =========================================
+   INSTANT BOOKING RECEIPT & WHATSAPP CONFIRMATION
+   ========================================= */
+.book-receipt {
+  margin-top: 8px;
+  padding: 20px;
+  border-radius: 20px;
+  background: linear-gradient(155deg, rgba(22, 32, 26, 0.72) 0%, rgba(12, 16, 20, 0.92) 100%);
+  border: 1px solid rgba(37, 211, 102, 0.36);
+  display: grid;
+  gap: 14px;
+}
+
+.receipt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.receipt-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #5ef096;
+}
+
+.receipt-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.receipt-sub {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.receipt-sub strong {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.receipt-rows {
+  display: grid;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.receipt-rows > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12.5px;
+}
+
+.receipt-rows span {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.receipt-rows strong {
+  color: #ffffff;
+  font-weight: 500;
+  text-align: right;
+}
+
+.receipt-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.receipt-actions .glass-action-tab {
+  height: 42px;
+  padding: 0 16px;
+  font-size: 13px;
+}
+
+.receipt-copy-btn {
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.receipt-copy-btn:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.receipt-foot {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  text-align: center;
+}
